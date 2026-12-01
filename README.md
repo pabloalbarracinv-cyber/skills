@@ -22,7 +22,7 @@ skills_grupo/
 │   ├── datos-demo-unicamente/
 │   └── entrega-documentada/
 └── antigravity/
-    └── .agent/        ← equivalente para Antigravity: reglas + workflows
+    └── .agents/       ← equivalente para Antigravity: reglas + workflows
         ├── rules/
         └── workflows/   ← se invocan con /plan, /ficha, /verificar
 ```
@@ -32,7 +32,7 @@ skills_grupo/
 1. **Copia esta carpeta dentro del repo de tu proyecto** (o clónala junto a él).
 2. Abre tu herramienta de IA **desde la raíz del proyecto**: ella sola encuentra
    `AGENTS.md` / `CLAUDE.md` / `GEMINI.md` según cuál uses.
-3. En **Antigravity**: copia la carpeta `.agent/` a la raíz de tu proyecto. Las
+3. En **Antigravity**: copia la carpeta `.agents/` (dentro de `antigravity/`) a la raíz de tu proyecto. Las
    reglas se aplican solas y los workflows se invocan escribiendo `/plan`,
    `/ficha` o `/verificar` en el chat.
 4. Cuando el agente necesite una skill, la lee de `skills/<nombre>/SKILL.md`.

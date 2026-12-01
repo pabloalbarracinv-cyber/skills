@@ -6,7 +6,7 @@ Si eres un agente de IA (ChatGPT, Claude, Gemini, Antigravity, Codex o cualquier
 
 1. **Primero `AGENTS.md`** — las reglas generales que aplican siempre, en cualquier tarea.
 2. **Después, la skill que aplique a la tarea**, en `skills/<nombre>/SKILL.md`. Cada skill trae sus propias instrucciones: léela completa antes de actuar.
-3. Si trabajas en **Antigravity**, usa además los workflows de `antigravity/.agent/workflows/` (`/plan`, `/ficha`, `/verificar`) y respeta las reglas de `antigravity/.agent/rules/`.
+3. Si trabajas en **Antigravity**, usa además los workflows de `antigravity/.agents/workflows/` (`/plan`, `/ficha`, `/verificar`) y respeta las reglas de `antigravity/.agents/rules/`.
 
 Los archivos `CLAUDE.md` y `GEMINI.md` son apuntadores: si tu herramienta los busca, síguelos — llevan a este mismo contenido.
 

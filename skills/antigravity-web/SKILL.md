@@ -75,11 +75,12 @@ interfaz lo ofrece, úsalo para construir.
 
 Los presets son **Request Review** (todo comando pide aprobación), **Default**
 (pregunta antes de lo sensible) y **Turbo** (todo corre sin restricciones ni
-sandbox). La regla de Pablo: **Request Review y `/plan` antes de implementar**
-para trabajo supervisado o de producción; Turbo solo para tareas acotadas y
-reversibles en ramas desechables, si él lo aprueba. El trabajo va siempre en
-rama propia del agente; **nadie fusiona a `main` desde Antigravity** ni toca
-despliegues de producción.
+sandbox). La regla de Pablo (decisión del 2026-12-01): **`/plan` antes de
+implementar, siempre**; el preset es **Turbo cuando opera su agente
+orquestador** (él pide, supervisa y verifica en GitHub, que es donde vive el
+control) y **Request Review cuando operan personas o nadie supervisa**. El
+trabajo va siempre en rama propia del agente; **nadie fusiona a `main` desde
+Antigravity** ni toca despliegues de producción.
 
 ## El prompt de 4 partes (fórmula oficial de Google)
 
